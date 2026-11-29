@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="840" viewBox="0 0 1200 840" role="img" aria-labelledby="t d">
+<title id="t">INSS de obra: análise técnica e regularização</title><desc id="d">Composição editorial técnica com planta arquitetônica, documentos e etapas CNO, SERO e CND.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111313"/><stop offset=".55" stop-color="#20231f"/><stop offset="1" stop-color="#302717"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8c7133"/><stop offset=".48" stop-color="#e1c477"/><stop offset="1" stop-color="#a17c32"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#c9a84c" stroke-opacity=".09" stroke-width="1"/></pattern>
+ <filter id="shadow"><feGaussianBlur stdDeviation="22"/></filter>
+</defs>
+<rect width="1200" height="840" rx="28" fill="url(#bg)"/><rect width="1200" height="840" rx="28" fill="url(#grid)"/>
+<circle cx="930" cy="170" r="210" fill="#c9a84c" opacity=".08" filter="url(#shadow)"/>
+<g transform="translate(90 100)">
+ <rect x="0" y="0" width="650" height="620" rx="18" fill="#191d1a" stroke="#c9a84c" stroke-opacity=".55" stroke-width="2"/>
+ <text x="38" y="54" fill="#d9c58e" font-family="Arial,sans-serif" font-size="18" letter-spacing="4">DUARTE ENGENHARIA  /  ANÁLISE</text>
+ <path d="M40 85H610" stroke="#c9a84c" stroke-opacity=".4"/>
+ <g transform="translate(48 120)" fill="none" stroke="#d7c79b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M20 30H285V205H20Z"/><path d="M20 112H150V205M150 30V112H285M95 30V112M150 112H215V205"/>
+  <path d="M285 75H400V205H285M340 75V140H400M285 140H340"/>
+  <path d="M20 205H400M20 30H400"/>
+  <path d="M42 15V-4M125 15V-4M208 15V-4M291 15V-4M374 15V-4" stroke="#c9a84c" stroke-width="2"/>
+  <path d="M4 30H-14M4 112H-14M4 205H-14M416 30H434M416 112H434M416 205H434" stroke="#c9a84c" stroke-width="2"/>
+ </g>
+ <g transform="translate(48 390)">
+  <rect width="170" height="150" rx="12" fill="#242820" stroke="#c9a84c" stroke-opacity=".65"/>
+  <path d="M28 42H142M28 62H124M28 82H137M28 102H104" stroke="#d8c68e" stroke-opacity=".65" stroke-width="4" stroke-linecap="round"/>
+  <text x="28" y="130" fill="#e5d19a" font-family="Arial,sans-serif" font-size="18" letter-spacing="2">DOCUMENTOS</text>
+  <rect x="190" width="170" height="150" rx="12" fill="#242820" stroke="#c9a84c" stroke-opacity=".65"/>
+  <text x="215" y="60" fill="#e4c875" font-family="Georgia,serif" font-size="38">CNO</text><text x="215" y="92" fill="#c7c8c0" font-family="Arial,sans-serif" font-size="15">Cadastro da obra</text><path d="M215 113H330" stroke="#c9a84c" stroke-width="2"/>
+  <rect x="380" width="170" height="150" rx="12" fill="#242820" stroke="#c9a84c" stroke-opacity=".65"/>
+  <text x="405" y="60" fill="#e4c875" font-family="Georgia,serif" font-size="38">SERO</text><text x="405" y="92" fill="#c7c8c0" font-family="Arial,sans-serif" font-size="15">Aferição</text><path d="M405 113H520" stroke="#c9a84c" stroke-width="2"/>
+ </g>
+</g>
+<g transform="translate(830 230)">
+ <circle cx="125" cy="125" r="120" fill="#c9a84c" opacity=".08"/><circle cx="125" cy="125" r="96" fill="none" stroke="url(#gold)" stroke-width="3"/>
+ <path d="M78 125L112 160L179 87" fill="none" stroke="#e4cf91" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="125" y="285" text-anchor="middle" fill="#e4cf91" font-family="Georgia,serif" font-size="32">CND</text>
+ <text x="125" y="322" text-anchor="middle" fill="#c7c8c0" font-family="Arial,sans-serif" font-size="17" letter-spacing="2">REGULARIDADE</text>
+</g>
+<g transform="translate(800 610)" fill="none" stroke="#c9a84c" stroke-opacity=".6"><path d="M0 0H290"/><path d="M0 18H190"/></g>
+<text x="90" y="790" fill="#c7c8c0" font-family="Arial,sans-serif" font-size="17" letter-spacing="3">DIAGNÓSTICO  •  AFERIÇÃO  •  REGULARIZAÇÃO</text>
+</svg>
