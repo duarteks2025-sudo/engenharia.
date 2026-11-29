@@ -94,3 +94,12 @@ p:not(.kicker):not(.credential):not(.privacy):not(.card-index){
 .hero-visual img{display:block;width:100%;height:100%;aspect-ratio:4/3;max-height:none;object-fit:contain;object-position:center;padding:0}
 @media(max-width:900px){.hero-visual{max-width:620px;aspect-ratio:4/3}}
 @media(max-width:540px){.hero-visual{width:100%;max-width:100%;aspect-ratio:4/3;max-height:390px}.hero-visual img{aspect-ratio:4/3}}
+
+/* Portfolio editorial premium */
+.locations-panel{margin:28px 0 16px;padding:28px;border:1px solid rgba(201,168,76,.42);background:linear-gradient(135deg,#171b18,#211d16)}
+.location-tags{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 18px}
+.location-tags span{display:inline-flex;align-items:center;min-height:38px;padding:8px 13px;border:1px solid rgba(201,168,76,.45);background:rgba(201,168,76,.06);color:#e8d9ad;font-size:12px;letter-spacing:.35px;border-radius:2px}
+.portfolio-cases .service-grid{margin-bottom:24px}
+.portfolio-cases .service-grid article{min-height:190px}
+.portfolio-cases .small-note{max-width:76ch}
+@media(max-width:540px){.locations-panel{padding:20px 17px}.location-tags{gap:8px}.location-tags span{font-size:11px;min-height:35px;padding:7px 10px}}
