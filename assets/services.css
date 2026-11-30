@@ -77,8 +77,7 @@ footer strong{color:var(--paper);letter-spacing:2px}footer>div:last-child{displa
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-
-/* Revisão editorial premium — parágrafos justificados com hifenização em português */
+/* Revisão editorial consolidada: legibilidade, responsividade e identidade premium */
 p:not(.kicker):not(.credential):not(.privacy):not(.card-index){
  text-align:justify;
  text-justify:inter-word;
@@ -90,21 +89,37 @@ p:not(.kicker):not(.credential):not(.privacy):not(.card-index){
 }
 .portfolio-reference{max-width:72ch;color:#d1d1c9;margin:0 0 28px}
 .portfolio-reference a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
-.hero-visual{aspect-ratio:4/3;max-height:520px;overflow:hidden;background:#171b18}
-.hero-visual img{display:block;width:100%;height:100%;aspect-ratio:4/3;max-height:none;object-fit:contain;object-position:center;padding:0}
-@media(max-width:900px){.hero-visual{max-width:620px;aspect-ratio:4/3}}
-@media(max-width:540px){.hero-visual{width:100%;max-width:100%;aspect-ratio:4/3;max-height:390px}.hero-visual img{aspect-ratio:4/3}}
-
-/* Portfolio editorial premium */
+.hero-visual{
+ aspect-ratio:4/3;
+ max-height:520px;
+ overflow:hidden;
+ background:#171b18;
+ border-color:rgba(201,168,76,.48);
+ box-shadow:0 22px 64px rgba(0,0,0,.22);
+}
+.hero-visual img{
+ display:block;
+ width:100%;
+ height:100%;
+ max-height:none;
+ aspect-ratio:4/3;
+ object-fit:contain;
+ object-position:center;
+ padding:0;
+}
+.hero-visual figcaption{display:none}
 .locations-panel{margin:28px 0 16px;padding:28px;border:1px solid rgba(201,168,76,.42);background:linear-gradient(135deg,#171b18,#211d16)}
 .location-tags{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 18px}
 .location-tags span{display:inline-flex;align-items:center;min-height:38px;padding:8px 13px;border:1px solid rgba(201,168,76,.45);background:rgba(201,168,76,.06);color:#e8d9ad;font-size:12px;letter-spacing:.35px;border-radius:2px}
 .portfolio-cases .service-grid{margin-bottom:24px}
 .portfolio-cases .service-grid article{min-height:190px}
-.portfolio-cases .small-note{max-width:100%;width:100%;hyphens:none;-webkit-hyphens:none;text-align:justify;text-align-last:start;word-spacing:normal;overflow-wrap:normal;word-break:normal}
-@media(max-width:540px){.locations-panel{padding:20px 17px}.location-tags{gap:8px}.location-tags span{font-size:11px;min-height:35px;padding:7px 10px}}
-
-/* Refinamento da identidade: preto profundo, branco, bege e dourado */
+.portfolio-cases .small-note{max-width:72ch;width:100%;hyphens:auto;-webkit-hyphens:auto;text-align:justify;text-align-last:start;word-spacing:normal;overflow-wrap:break-word;word-break:normal}
 h1,h2,h3{color:var(--white)}
-.hero-visual figcaption{display:none}
-.hero-visual{border-color:rgba(201,168,76,.48);box-shadow:0 22px 64px rgba(0,0,0,.22)}
+@media(max-width:900px){.hero-visual{max-width:620px;aspect-ratio:4/3}}
+@media(max-width:540px){
+ .hero-visual{width:100%;max-width:100%;aspect-ratio:4/3;max-height:390px}
+ .hero-visual img{aspect-ratio:4/3}
+ .locations-panel{padding:20px 17px}
+ .location-tags{gap:8px}
+ .location-tags span{font-size:11px;min-height:35px;padding:7px 10px}
+}
