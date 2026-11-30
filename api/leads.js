@@ -1,7 +1,7 @@
 const { createHmac } = require('node:crypto');
-const SERVICES = ['Regularização de imóvel / Habite-se','INSS de obra / CNO / CND','Perícia ou laudo técnico','Averbação de construção','Retificação de área','Bombeiros (AVCB/CLCB)','Outro'];
+const SERVICES = ['Regularização de imóvel / Habite-se','INSS de obra / CNO / CND','Perícia ou laudo técnico','Averbação de construção','Retificação de área','Bombeiros (AVCB/CLCB)','Instituição e individualização de condomínio','Consultoria / Diagnóstico de processo','Mentoria para profissionais','Outro'];
 const SOURCES = ['','Google','Bing','Instagram','Facebook','YouTube','Indicação','Outro'];
-const CRM_ORIGIN = 'https://duarte-engenharia-gestao.lovelygull6.chatgpt.site';
+const CRM_ORIGIN = 'https://duarte-engenharia-gestao.duarteks2025.chatgpt.site';
 function validText(v,min,max){return typeof v === 'string' && v.trim().length>=min && v.length<=max && !/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/.test(v);}
 function parseLead(input) {
   if (!input || typeof input!=='object' || Array.isArray(input) || JSON.stringify(input).length > 10000) return null;
