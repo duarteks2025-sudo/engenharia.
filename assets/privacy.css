@@ -1,0 +1,9 @@
+.duarte-consent{position:fixed;z-index:10000;bottom:16px;left:16px;right:16px;max-width:760px;margin:auto;padding:20px;background:#fffdf8;color:#20201d;border:1px solid #94713a;border-radius:12px;box-shadow:0 8px 36px #0003;font:14px/1.5 system-ui,sans-serif}
+.duarte-consent[hidden]{display:none}
+.duarte-consent p{margin:0 0 12px}
+.duarte-consent a{color:#59401b;text-decoration:underline}
+.duarte-consent div{display:flex;gap:10px;flex-wrap:wrap}
+.duarte-consent button{flex:1;min-height:44px;padding:10px 14px;background:#f8f3e8;color:#20201d;border:1px solid #94713a;border-radius:6px;cursor:pointer;font:600 14px/1.3 system-ui,sans-serif}
+.duarte-consent button:focus-visible,.duarte-privacy-settings:focus-visible{outline:3px solid #376ccc;outline-offset:3px}
+.duarte-privacy-settings{display:block;margin:20px auto;padding:12px;border:1px solid currentColor;background:transparent;color:inherit;text-decoration:underline;cursor:pointer;font:14px/1.4 system-ui,sans-serif}
+@media(max-width:480px){.duarte-consent{bottom:8px;left:8px;right:8px;padding:14px}.duarte-consent button{flex-basis:100%}}
