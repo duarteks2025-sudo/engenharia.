@@ -51,7 +51,7 @@
     const phone = form.elements.phone;
     phone.addEventListener('input', () => phone.setCustomValidity(''));
     const diagnose = form.querySelector('[data-diagnose]');
-    if (diagnose) diagnose.addEventListener('click', () => diagnostic(form));
+    if (diagnose) diagnose.addEventListener('click', () => { diagnostic(form); if (typeof window.duarteTrack === 'function') window.duarteTrack('diagnostic_completed'); });
     form.addEventListener('submit', async event => {
       event.preventDefault();
       const digits = phone.value.replace(/\D/g, '');
@@ -70,9 +70,11 @@
         const result = await response.json();
         if (!response.ok || result.ok !== true) throw new Error('not-saved');
         status.textContent = 'Solicitação recebida. A Duarte Engenharia retornará pelo contato informado.';
+        if (typeof window.duarteTrack === 'function') window.duarteTrack('generate_lead');
         form.reset();
       } catch (_) {
         status.textContent = 'Não foi possível confirmar o recebimento. Seus dados continuam preenchidos. Tente novamente ou envie pelo WhatsApp.';
+        if (typeof window.duarteTrack === 'function') window.duarteTrack('form_error');
         fallback.hidden = false;
       } finally { button.disabled = false; }
     });
