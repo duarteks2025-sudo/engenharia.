@@ -26,7 +26,8 @@
   }
   function collect(form) {
     const values = Object.fromEntries(new FormData(form));
-    const service = form.dataset.service || values.service;
+    const interest = values.serviceInterest || '';
+    const service = interest.includes('INSS') ? 'INSS de obra / CNO / CND' : interest.includes('Averbação') ? 'Averbação de construção' : interest.includes('Regularização de imóvel') || interest.includes('Habite-se') ? 'Regularização de imóvel / Habite-se' : 'Outro';
     const fields = [['personType','Responsável'],['area','Área (m²)'],['constructionType','Tipo de construção'],['start','Início'],['end','Conclusão'],['cno','CNO'],['sero','SERO'],['accounting','Escrituração'],['labor','Mão de obra'],['payments','Recolhimentos']];
     const diagnosis = fields.filter(([key]) => values[key]).map(([key,label]) => label + ': ' + values[key]).join('\n');
     return { requestId: crypto.randomUUID(), name: values.name.trim(), phone: values.phone.trim(), email: (values.email || '').trim(), service, city: values.city.trim(), source: values.source || '', situation: [values.serviceInterest ? 'Serviço de interesse: ' + values.serviceInterest : '', values.situation, diagnosis].filter(Boolean).join('\n').slice(0, 1500), website: values.website || '', attribution: { landingPage: first.landingPage, referrer: first.referrer, firstSource: inferredSource(first), lastSource: inferredSource(current), utmSource: first.utm_source || '', utmMedium: first.utm_medium || '', utmCampaign: first.utm_campaign || '', utmContent: first.utm_content || '', utmTerm: first.utm_term || '' } };
