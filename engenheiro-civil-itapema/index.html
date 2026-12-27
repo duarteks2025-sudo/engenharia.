@@ -28,7 +28,7 @@
   "logo": "https://www.engenhariaduarte.com.br/assets/logo.webp",
   "telephone": "+55-47-99123-3830",
   "email": "contato@engenhariaduarte.com.br",
-  "description": "Engenharia civil especializada em regularização de imóveis, habite-se, averbação e regularização fiscal de obras, incluindo INSS de obra.",
+  "description": "Engenharia civil especializada em regularização de imóveis, habite-se, averbação e INSS de obra (regularização fiscal da construção), incluindo INSS de obra.",
   "founder": {
     "@type": "Person",
     "name": "Kézia Duarte",
@@ -62,12 +62,12 @@ p,.copy,.service-copy,.faq details p,.lead-copy{ text-align:left;text-justify:au
 @media(max-width:560px){.hero-copy .lead,.section-heading>p:not(.section-label),.service-card .service-copy,.authority-copy p,.method p,.local-band p,.faq details p,.contact .lead-copy{text-align:left;hyphens:auto}}
 p{margin:0 0 16px}
 h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:500;line-height:1.12;letter-spacing:-.02em}
-header{height:82px;padding:0 clamp(22px,6vw,92px);display:flex;align-items:center;gap:28px;border-bottom:1px solid var(--line);background:rgba(8,8,8,.96);position:relative;z-index:3}
-.brand{display:flex;align-items:center;gap:12px;margin-right:auto}.brand-logo{display:block;width:58px;height:58px;object-fit:contain;border-radius:50%}
+header{min-height:82px;height:auto;padding:10px clamp(18px,4vw,64px);display:flex;align-items:center;gap:clamp(10px,1.5vw,22px);border-bottom:1px solid var(--line);background:rgba(8,8,8,.96);position:relative;z-index:3}
+.brand{display:flex;align-items:center;gap:12px;margin-right:auto;flex:0 0 auto;min-width:max-content}.brand-logo{display:block;width:58px;height:58px;object-fit:contain;border-radius:0;flex:0 0 58px}
 .brand-mark{width:38px;height:38px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font:500 25px 'Playfair Display',serif}
 .brand-name{font:600 16px 'Playfair Display',serif;letter-spacing:2.5px}
 .brand-name small{display:block;color:var(--gold);font:600 9px Inter,sans-serif;letter-spacing:3.1px;margin-top:3px}
-nav{display:flex;align-items:center;gap:26px;font:600 10px Inter,sans-serif;letter-spacing:1.2px;text-transform:uppercase}
+nav{display:flex;align-items:center;gap:clamp(12px,1.7vw,22px);flex-wrap:nowrap;white-space:nowrap;font:600 10px Inter,sans-serif;letter-spacing:.8px;text-transform:uppercase;flex-shrink:0}
 nav a{color:#d7d3c9;transition:color .2s}nav a:hover{color:var(--gold-light)}
 .header-cta,.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 23px;background:linear-gradient(110deg,#987522,#e4c66e 48%,#b38c35);color:#100e08;font:800 10px Inter,sans-serif;letter-spacing:1.15px;text-transform:uppercase;border:0}
 .header-cta{min-height:40px;padding:0 17px;white-space:nowrap}
@@ -84,8 +84,8 @@ h1 em{font-style:normal;color:var(--gold-light)}
 .hero-credentials{border-top:1px solid var(--line);padding-top:20px;color:#c6c1b5;font-size:11px;letter-spacing:.5px}
 .hero-credentials strong{color:#fff;font-weight:600}
 
-.proof-strip{display:grid;grid-template-columns:repeat(4,1fr);background:#111;padding:27px clamp(22px,7vw,110px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.proof{padding:4px 24px;border-right:1px solid var(--line)}.proof:first-child{padding-left:0}.proof:last-child{border:0}
+.proof-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#111;padding:27px clamp(22px,7vw,110px);border-top:1px solid var(--line);border-bottom:1px solid var(--line);gap:0;max-width:100%;overflow:hidden}
+.proof{padding:4px clamp(10px,2vw,24px);border-right:1px solid var(--line);min-width:0}.proof:first-child{padding-left:0}.proof:last-child{border:0}
 .proof strong{display:block;font:500 27px 'Playfair Display',serif;color:var(--gold-light);margin-bottom:4px}
 .proof span{font:600 9px/1.6 Inter,sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:#b9b5aa}
 .section{padding:94px clamp(22px,7vw,110px);max-width:1600px;margin:auto}
@@ -150,6 +150,12 @@ footer strong{color:#eee5d0;letter-spacing:2px}footer>div:last-child{display:fle
 @media(max-width:560px){header{gap:10px}.brand-name{font-size:14px}.header-cta{font-size:9px;padding:0 11px;min-height:36px}nav{font-size:9px;gap:12px}.hero{padding:52px 22px 45px;min-height:0}h1{font-size:43px}.hero-copy .lead{font-size:15px}.hero-actions{display:grid}.hero-actions a{width:100%}.proof-strip{padding:23px 22px;gap:16px 8px}.proof{padding:4px 12px}.proof strong{font-size:23px}.proof span{font-size:8px}.section{padding:65px 22px}.services-grid,.method-grid,.authority-list{grid-template-columns:1fr}.service-card{padding:27px 23px;min-height:0}.service-card h3{font-size:29px}.authority-number{font-size:76px}.local-band .section{padding:50px 22px}.contact{padding:62px 22px}.fields{grid-template-columns:1fr;gap:0}footer{flex-direction:column}footer>div:last-child{flex-direction:column;gap:10px}}
 @media(max-width:390px){header{padding-left:16px;padding-right:16px}.brand{gap:8px}.brand-logo{width:46px;height:46px}.brand-name{font-size:12px}.header-cta{font-size:8px;letter-spacing:.5px;padding:0 9px}nav{gap:9px;font-size:8px;letter-spacing:.7px}h1{font-size:clamp(35px,10vw,40px)}.hero{padding-left:18px;padding-right:18px}.section,.contact{padding-left:18px;padding-right:18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.analysis-note{font-size:12px;line-height:1.7;color:#d2c9ae;max-width:700px;margin:-12px 0 26px}
+.whatsapp-float{position:fixed;right:22px;bottom:22px;z-index:20;display:flex;align-items:center;gap:9px;padding:13px 17px;border-radius:999px;background:#1f9d57;color:#fff;font:700 11px Inter,sans-serif;box-shadow:0 8px 28px #0008}
+.case-proof{background:#111;border-block:1px solid var(--line)}.case-proof .section{padding-top:58px;padding-bottom:58px}.case-proof h2{font-size:clamp(32px,4vw,48px);margin:15px 0}.case-proof p{color:#d0ccc2;max-width:900px;text-align:justify}.google-seal{display:inline-flex;margin-top:14px;padding:10px 15px;border:1px solid var(--gold);color:var(--gold-light);font-size:11px;font-weight:700;letter-spacing:.6px}
+@media(max-width:900px){header{padding:12px 18px;gap:12px}nav{gap:13px;font-size:9px;letter-spacing:.5px}.header-cta{padding:0 12px}}
+@media(max-width:560px){header{flex-wrap:wrap;gap:10px}nav{order:3;width:100%;justify-content:flex-start;gap:18px;overflow-x:auto;white-space:nowrap;padding:10px 0 4px}.proof-strip{grid-template-columns:1fr;gap:10px;padding:20px 22px}.proof,.proof:first-child{padding:8px 0;border-right:0;border-bottom:1px solid var(--line)}.proof:last-child{border-bottom:0}.proof strong{font-size:23px}.proof span{font-size:9px}.analysis-note{margin:0 0 22px}.whatsapp-float{right:14px;bottom:14px;padding:12px 14px}.case-proof .section{padding-top:48px;padding-bottom:48px}}
 </style>
 <script type="application/ld+json">
 {
@@ -163,14 +169,14 @@ footer strong{color:#eee5d0;letter-spacing:2px}footer>div:last-child{display:fle
   "areaServed":[{"@type":"City","name":"Itapema"},{"@type":"Place","name":"Meia Praia, Itapema, Santa Catarina"},{"@type":"City","name":"Porto Belo"},{"@type":"City","name":"Bombinhas"},{"@type":"City","name":"Balneário Camboriú"},{"@type":"City","name":"Itajaí"}]
 }
 </script>
-<script src="/assets/leads.js" defer></script>
+
 </head>
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
 <header>
 <a class="brand" href="/" aria-label="Duarte Engenharia, página inicial"><img class="brand-logo" src="/assets/logo.webp" alt="Logomarca oficial Duarte Engenharia" width="58" height="58"><span class="brand-name">DUARTE<small>ENGENHARIA</small></span></a>
-<nav aria-label="Navegação principal"><a href="#regularizacao">Regularização</a><a href="#inss">INSS de obra</a><a href="#metodo">Método de trabalho</a><a href="#reputacao">Avaliações</a><a href="#contato">Contato</a></nav>
-<a class="header-cta" href="#contato">Solicitar análise ↗</a>
+<nav aria-label="Navegação principal"><a href="#regularizacao">Regularização</a><a href="#inss">INSS de Obra</a><a href="#metodo">Método</a><a href="#contato">Contato</a></nav>
+<a class="header-cta" href="https://wa.me/5547991233830?text=Ol%C3%A1%2C%20vim%20pela%20p%C3%A1gina%20de%20Itapema%20e%20quero%20entender%20a%20pend%C3%AAncia%20do%20meu%20im%C3%B3vel.">Solicitar análise ↗</a>
 </header>
 <main id="conteudo">
 <section class="hero">
@@ -178,17 +184,17 @@ footer strong{color:#eee5d0;letter-spacing:2px}footer>div:last-child{display:fle
 <p class="eyebrow">Engenharia especializada · Itapema e região</p>
 <h1>Engenheira Civil em Itapema. <em>Regularização de imóveis e INSS de obra com critério técnico.</em></h1>
 <p class="lead">Seu imóvel exige mais do que um protocolo. Exige critério técnico. A Duarte Engenharia conduz regularizações imobiliárias e fiscais de obras com análise documental, interpretação das exigências e definição das providências adequadas para proprietários, empresas e investidores em Itapema, Meia Praia e região.</p>
-<div class="hero-actions"><a class="btn" href="#contato">Quero resolver minha pendência ↗</a><a class="btn-outline" href="#servicos">Conhecer as especialidades</a></div>
+<div class="hero-actions"><a class="btn" href="https://wa.me/5547991233830?text=Ol%C3%A1%2C%20vim%20pela%20p%C3%A1gina%20de%20Itapema%20e%20quero%20entender%20a%20pend%C3%AAncia%20do%20meu%20im%C3%B3vel.">Quero resolver minha pendência ↗</a><a class="btn-outline" href="#servicos">Conhecer as especialidades</a></div>
+<p class="analysis-note">O primeiro passo é a análise preliminar do seu caso. Ela não é gratuita: pelo WhatsApp, você conta a situação e recebe o valor e o escopo dessa análise antes de contratar, sem surpresa.</p>
 <p class="hero-credentials"><strong>Kézia Duarte</strong> · Engenheira Civil | Perita Judicial<br>CREA-SC 191277-4 · CREA-RS 253921</p>
 </div>
 
 </section>
 
 <section class="proof-strip" aria-label="Credenciais profissionais">
-<div class="proof"><strong>300+</strong><span>Imóveis regularizados</span></div>
-<div class="proof"><strong>2 estados</strong><span>Registro profissional SC e RS</span></div>
+<div class="proof"><strong>3 estados</strong><span>Atuação em SC, RS e PR</span></div>
 <div class="proof"><strong>Perita</strong><span>Atuação em engenharia judicial</span></div>
-<div class="proof"><strong>4,9 ★</strong><span>28 avaliações no Google</span></div>
+<div class="proof"><strong>4,9</strong><span>28 avaliações no Google</span></div>
 </section>
 
 <section class="section" id="servicos">
@@ -206,7 +212,7 @@ footer strong{color:#eee5d0;letter-spacing:2px}footer>div:last-child{display:fle
 <a class="service-link" href="https://wa.me/5547991233830?text=Ol%C3%A1%2C%20preciso%20de%20uma%20an%C3%A1lise%20para%20regulariza%C3%A7%C3%A3o%20de%20im%C3%B3vel%20em%20Itapema.">Solicitar análise de regularização ↗</a>
 </article>
 <article class="service-card" id="inss">
-<span class="index">02 / REGULARIZAÇÃO FISCAL DE OBRAS</span>
+<span class="index">02 / INSS DE OBRA (REGULARIZAÇÃO FISCAL DA CONSTRUÇÃO)</span>
 <h3>Precisa regularizar o INSS da construção ou obter a CND da obra?</h3>
 <p class="service-copy">Avaliamos os dados cadastrais, a área, o período de execução, a documentação contábil e de mão de obra e os elementos fiscais disponíveis para identificar as providências aplicáveis à regularização previdenciária da construção.</p>
 <ul><li>Inscrição, conferência e atualização do CNO;</li><li>Análise de aferição e procedimentos no SERO;</li><li>Conferência de DCTFWeb e pendências para emissão da CND;</li><li>Análise documental de decadência, conforme datas e provas;</li><li>Verificação de fator de ajuste e demais critérios aplicáveis;</li><li>Análise técnica individualizada para verificar oportunidades de redução legal do INSS, quando aplicável.</li></ul>
@@ -217,7 +223,7 @@ footer strong{color:#eee5d0;letter-spacing:2px}footer>div:last-child{display:fle
 
 <section class="authority">
 <div class="section authority-layout">
-<div><div class="authority-gallery"><img class="authority-site-photo" src="/kezia-hero.png" alt="Kézia Duarte em fotografia institucional utilizada no site oficial da Duarte Engenharia" width="798" height="1500" loading="lazy" decoding="async"></div><div class="authority-number">300+<small>IMÓVEIS REGULARIZADOS COM ART</small></div></div>
+<div><div class="authority-gallery"><img class="authority-site-photo" src="/kezia-hero.png" alt="Kézia Duarte em fotografia institucional utilizada no site oficial da Duarte Engenharia" width="798" height="1500" loading="lazy" decoding="async"></div></div>
 <div>
 <p class="section-label">Responsabilidade profissional</p>
 <h2>Experiência prática. Análise fundamentada. Responsabilidade técnica.</h2>
@@ -267,6 +273,8 @@ footer strong{color:#eee5d0;letter-spacing:2px}footer>div:last-child{display:fle
 </div>
 </section>
 
+<section class="case-proof" id="caso-real"><div class="section"><p class="section-label">Experiência prática</p><h2>Caso real, sem exposição do cliente</h2><p>Num caso real no litoral de Santa Catarina, a cobrança de INSS de obra caiu 50,2% depois da conferência do cadastro, da área e das datas da construção. Nem toda cobrança é devida no valor apresentado. Antes de pagar, confira o cálculo.</p><a class="google-seal" href="https://share.google/8OHrpvAil8EkFcq3s" target="_blank" rel="noopener">4,9 no Google — 28 avaliações · Ler avaliações ↗</a></div></section>
+
 <section class="local-band">
 <div class="section">
 <div><p class="section-label">Presença regional · Atendimento online</p><h2>Itapema, Meia Praia e municípios próximos.</h2></div>
@@ -292,28 +300,22 @@ footer strong{color:#eee5d0;letter-spacing:2px}footer>div:last-child{display:fle
 <p class="section-label">Atendimento técnico · Itapema e região</p>
 <h2>Vamos entender o que está impedindo seu imóvel ou sua obra de avançar.</h2>
 <p class="lead-copy">Descreva brevemente sua necessidade. A equipe da Duarte Engenharia fará o primeiro contato para compreender a situação e orientar quais informações serão necessárias para avaliar o atendimento.</p>
-<div class="notice">O contato inicial é uma triagem comercial. O diagnóstico técnico, a análise documental aprofundada, a vistoria e a definição de honorários são realizados conforme escopo contratado.</div>
+<div class="notice">O primeiro contato é uma análise preliminar: você informa a situação e recebe previamente o valor e o escopo dessa etapa. A análise documental aprofundada, a vistoria e a definição de honorários do serviço completo são realizados conforme o escopo contratado.</div>
 <a class="text-link" href="https://wa.me/5547991233830?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20um%20servi%C3%A7o%20de%20engenharia%20em%20Itapema.">Prefiro falar diretamente pelo WhatsApp ↗</a>
 </div>
-<form id="leadForm" data-lead-form data-service="Itapema - Regularização imobiliária / INSS de obra">
-<div class="fields">
+<form id="leadForm" data-lead-form>
 <label>Seu nome<input name="name" required minlength="2" maxlength="120" autocomplete="name"></label>
 <label>WhatsApp com DDD<input name="phone" type="tel" required maxlength="20" autocomplete="tel" placeholder="(47) 99999-9999"></label>
-<label>E-mail, se preferir<input name="email" type="email" maxlength="254" autocomplete="email"></label>
-<label>Cidade e bairro do imóvel/obra<input name="city" required minlength="2" maxlength="100" placeholder="Ex.: Itapema, Meia Praia"></label>
-<label>Qual serviço você procura?<select name="serviceInterest" required><option value="">Selecione</option><option>Regularização de imóvel</option><option>Habite-se ou alvará</option><option>Averbação de construção</option><option>INSS de obra / CNO / SERO / CND</option><option>Análise de decadência de INSS</option><option>Outro / Ainda não sei</option></select></label>
-<label>Como nos encontrou?<select name="source"><option value="">Prefiro não informar</option><option>Google</option><option>Instagram</option><option>Indicação</option><option>Outro</option></select></label>
-</div>
-<label>Conte brevemente o que precisa resolver<textarea name="situation" maxlength="1500" rows="4" placeholder="Ex.: imóvel sem habite-se, ampliação não averbada ou obra com pendência na Receita Federal."></textarea></label>
-<label class="honeypot" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
-<p class="privacy">Seus dados serão utilizados para analisar a solicitação e retornar o contato. A origem do acesso e os parâmetros de campanha, quando disponíveis, ajudam a identificar o atendimento. <a href="/privacidade/">Leia a política de privacidade.</a></p>
-<button class="btn" type="submit">Enviar solicitação ↗</button>
-<p data-status role="status" aria-live="polite"></p>
-<a data-fallback class="text-link" hidden>Continuar pelo WhatsApp ↗</a>
-<noscript><p>Para enviar sem JavaScript, entre em contato pelo WhatsApp ou pelo e-mail contato@engenhariaduarte.com.br.</p></noscript>
+<label>Conte brevemente o que precisa resolver<textarea name="situation" required minlength="5" maxlength="1500" rows="4" placeholder="Ex.: imóvel sem habite-se, ampliação não averbada ou pendência de INSS de obra."></textarea></label>
+<p class="privacy">Seus dados serão usados para preparar sua mensagem e iniciar o atendimento pelo WhatsApp.</p>
+<button class="btn" type="submit">Enviar e falar no WhatsApp ↗</button><p data-status role="status" aria-live="polite"></p>
 </form>
 </section>
 </main>
-<footer><div><img src="/assets/logo.webp" alt="Duarte Engenharia" width="74" height="74" style="display:block;object-fit:contain;margin-bottom:12px"><strong>DUARTE ENGENHARIA</strong><p style="margin-top:8px">Kézia Duarte · Engenheira Civil | Perita Judicial<br>CREA-SC 191277-4 · CREA-RS 253921<br>Atendimento online em Itapema e região · (47) 99123-3830</p></div><div><a href="/inss-de-obra/">INSS de obra</a><a href="/regularizacao-de-imoveis-balneario-camboriu/">Regularização de imóveis</a><a href="/habite-se-averbacao-balneario-camboriu/">Habite-se e averbação</a><a href="/privacidade/">Privacidade</a><a href="mailto:contato@engenhariaduarte.com.br">contato@engenhariaduarte.com.br</a></div></footer>
+<footer><div><img src="/assets/logo.webp" alt="Duarte Engenharia" width="74" height="74" style="display:block;object-fit:contain;margin-bottom:12px"><strong>DUARTE ENGENHARIA</strong><p style="margin-top:8px">Kézia Duarte · Engenheira Civil | Perita Judicial<br>CREA-SC 191277-4 · CREA-RS 253921<br>Atuação em SC, RS e PR · Atendimento online em Itapema e região · (47) 99123-3830</p></div><div><a href="/inss-de-obra/">INSS de obra</a><a href="/regularizacao-de-imoveis-balneario-camboriu/">Regularização de imóveis</a><a href="/habite-se-averbacao-balneario-camboriu/">Habite-se e averbação</a><a href="/privacidade/">Privacidade</a><a href="mailto:contato@engenhariaduarte.com.br">contato@engenhariaduarte.com.br</a></div></footer>
+<a class="whatsapp-float" href="https://wa.me/5547991233830?text=Ol%C3%A1%2C%20vim%20pela%20p%C3%A1gina%20de%20Itapema%20e%20quero%20entender%20a%20pend%C3%AAncia%20do%20meu%20im%C3%B3vel." target="_blank" rel="noopener" aria-label="Falar com a Duarte Engenharia pelo WhatsApp">WhatsApp · Fale conosco</a>
+<script>
+(function(){var f=document.getElementById('leadForm');if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();if(!f.reportValidity())return;var d=new FormData(f);var msg=['Olá, vim pela página de Itapema e quero entender a pendência do meu imóvel.','Nome: '+d.get('name'),'Meu WhatsApp: '+d.get('phone'),'Situação: '+d.get('situation')].join(String.fromCharCode(10));var url='https://wa.me/5547991233830?text='+encodeURIComponent(msg);var w=window.open(url,'_blank');var st=f.querySelector('[data-status]');st.textContent=w?'Mensagem preparada. Conclua o envio na conversa do WhatsApp aberta.':'O navegador bloqueou a janela. Use o botão flutuante do WhatsApp para continuar.';});})();
+</script>
 </body>
 </html>
