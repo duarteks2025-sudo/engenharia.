@@ -29,7 +29,7 @@
     const service = form.dataset.service || values.service;
     const fields = [['personType','Responsável'],['area','Área (m²)'],['constructionType','Tipo de construção'],['start','Início'],['end','Conclusão'],['cno','CNO'],['sero','SERO'],['accounting','Escrituração'],['labor','Mão de obra'],['payments','Recolhimentos']];
     const diagnosis = fields.filter(([key]) => values[key]).map(([key,label]) => label + ': ' + values[key]).join('\n');
-    return { requestId: crypto.randomUUID(), name: values.name.trim(), phone: values.phone.trim(), email: (values.email || '').trim(), service, city: values.city.trim(), source: values.source || '', situation: [values.situation, diagnosis].filter(Boolean).join('\n').slice(0, 1500), website: values.website || '', attribution: { landingPage: first.landingPage, referrer: first.referrer, firstSource: inferredSource(first), lastSource: inferredSource(current), utmSource: first.utm_source || '', utmMedium: first.utm_medium || '', utmCampaign: first.utm_campaign || '', utmContent: first.utm_content || '', utmTerm: first.utm_term || '' } };
+    return { requestId: crypto.randomUUID(), name: values.name.trim(), phone: values.phone.trim(), email: (values.email || '').trim(), service, city: values.city.trim(), source: values.source || '', situation: [values.serviceInterest ? 'Serviço de interesse: ' + values.serviceInterest : '', values.situation, diagnosis].filter(Boolean).join('\n').slice(0, 1500), website: values.website || '', attribution: { landingPage: first.landingPage, referrer: first.referrer, firstSource: inferredSource(first), lastSource: inferredSource(current), utmSource: first.utm_source || '', utmMedium: first.utm_medium || '', utmCampaign: first.utm_campaign || '', utmContent: first.utm_content || '', utmTerm: first.utm_term || '' } };
   }
   function diagnostic(form) {
     const values = Object.fromEntries(new FormData(form));
@@ -63,7 +63,7 @@
       const fallback = form.querySelector('[data-fallback]');
       const payload = collect(form);
       fallback.hidden = true;
-      fallback.href = 'https://wa.me/5547991233830?text=' + encodeURIComponent(['Olá, gostaria de solicitar uma análise técnica.', 'Nome: '+payload.name, 'WhatsApp: '+payload.phone, 'E-mail: '+payload.email, 'Serviço: '+payload.service, 'Cidade/UF: '+payload.city, 'Origem informada: '+payload.source, 'Página de entrada: '+payload.attribution.landingPage, payload.situation].join('\n'));
+      fallback.href = 'https://wa.me/5547991233830?text=' + encodeURIComponent(['Olá, gostaria de solicitar uma análise técnica.', 'Nome: '+payload.name, 'WhatsApp: '+payload.phone, 'E-mail: '+payload.email, 'Serviço: '+payload.service, 'Interesse: '+(new FormData(form).get('serviceInterest') || ''), 'Cidade/UF: '+payload.city, 'Origem informada: '+payload.source, 'Página de entrada: '+payload.attribution.landingPage, payload.situation].join('\n'));
       button.disabled = true; status.textContent = 'Enviando sua solicitação…';
       try {
         const response = await fetch('/api/leads', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(payload), signal:AbortSignal.timeout(15000)});
