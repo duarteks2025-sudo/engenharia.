@@ -428,14 +428,8 @@ main h1,main h2,main h3{
 }
 </script>
 
-<!-- Google Analytics 4 · Duarte Engenharia -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-WX3RZ19389"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-WX3RZ19389');
-</script>
+
+<script defer src="/assets/analytics.js"></script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
@@ -658,35 +652,9 @@ main h1,main h2,main h3{
 </footer>
 <a class="whatsapp-float" href="https://wa.me/5547991233830?text=Ol%C3%A1%2C%20vim%20pela%20p%C3%A1gina%20de%20Itapema%20e%20quero%20entender%20a%20pend%C3%AAncia%20do%20meu%20im%C3%B3vel." target="_blank" rel="noopener" aria-label="Falar com a Duarte Engenharia pelo WhatsApp">WhatsApp · Fale conosco</a>
 <script>
-(function(){var f=document.getElementById('leadForm');if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();if(!f.reportValidity())return;var d=new FormData(f);var msg=['Olá, vim pela página de Itapema e quero entender a pendência do meu imóvel.','Nome: '+d.get('name'),'Meu WhatsApp: '+d.get('phone'),'Situação: '+d.get('situation')].join(String.fromCharCode(10));var url='https://wa.me/5547991233830?text='+encodeURIComponent(msg);var w=window.open(url,'_blank');var st=f.querySelector('[data-status]');st.textContent=w?'Mensagem preparada. Conclua o envio na conversa do WhatsApp aberta.':'O navegador bloqueou a janela. Use o botão flutuante do WhatsApp para continuar.';});})();
+(function(){var f=document.getElementById('leadForm');if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();if(!f.reportValidity())return;var d=new FormData(f);var msg=['Olá, vim pela página de Itapema e quero entender a pendência do meu imóvel.','Nome: '+d.get('name'),'Meu WhatsApp: '+d.get('phone'),'Situação: '+d.get('situation')].join(String.fromCharCode(10));var url='https://wa.me/5547991233830?text='+encodeURIComponent(msg);var w=window.open(url,'_blank');if(w&&typeof window.duarteTrack==='function')window.duarteTrack('whatsapp_click');var st=f.querySelector('[data-status]');st.textContent=w?'Mensagem preparada. Conclua o envio na conversa do WhatsApp aberta.':'O navegador bloqueou a janela. Use o botão flutuante do WhatsApp para continuar.';});})();
 </script>
 <script>(function(){var b=document.querySelector(".mobile-menu-toggle"),n=document.getElementById("itapema-nav");if(!b||!n)return;b.addEventListener("click",function(){var open=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",String(!open));n.classList.toggle("is-open",!open);});n.addEventListener("click",function(e){if(e.target.closest("a")){b.setAttribute("aria-expanded","false");n.classList.remove("is-open");}});})();</script>
-<!-- Mensuração de conversões da landing page de Itapema -->
-<script>
-(function(){
-  if(typeof window.gtag !== 'function') return;
-  document.addEventListener('click', function(event){
-    var link = event.target.closest('a[href]');
-    if(!link) return;
-    var href = link.getAttribute('href') || '';
-    if(/^https?:\/\/(wa\.me|api\.whatsapp\.com)\//i.test(href)){
-      window.gtag('event', 'whatsapp_click', {
-        page_area: 'itapema',
-        link_text: (link.innerText || link.getAttribute('aria-label') || '').trim().slice(0,80)
-      });
-    }
-  });
-  var form = document.getElementById('leadForm');
-  if(form){
-    form.addEventListener('submit', function(){
-      if(!form.reportValidity()) return;
-      window.gtag('event', 'generate_lead', {
-        method: 'whatsapp_form',
-        page_area: 'itapema'
-      });
-    });
-  }
-})();
-</script>
+
 </body>
 </html>
