@@ -262,6 +262,20 @@ main p:not(.section-label):not(.eyebrow):not(.analysis-note):not(.hero-credentia
   }
 }
 
+
+/* Correção de títulos: alinhamento natural e hierarquia tipográfica preservada */
+.case-proof h2,.local-band h2{ text-align:left; text-align-last:left; text-justify:auto; hyphens:none; letter-spacing:-.02em; }
+.case-proof h2{font-size:clamp(32px,4vw,48px)}
+.local-band h2{font-size:clamp(32px,4vw,48px);line-height:1.12}
+.site-footer{align-items:flex-start;min-width:0}
+.footer-brand,.footer-contact{min-width:0;max-width:100%}
+.footer-credentials{margin-top:8px;line-height:1.8;overflow-wrap:anywhere}
+.footer-services{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 22px;margin-top:22px;max-width:650px}
+.footer-services a,.footer-services span,.footer-contact a{font-size:11px;line-height:1.6;color:#aaa69c;overflow-wrap:anywhere}
+.footer-services a:hover,.footer-contact a:hover{color:var(--gold-light)}
+.footer-contact{display:flex;flex-direction:column;gap:14px;overflow-wrap:anywhere}
+@media(max-width:760px){.site-footer{gap:26px}.footer-services{grid-template-columns:1fr;gap:9px}.footer-contact{padding-top:4px}}
+
 </style>
 <script type="application/ld+json">
 {
@@ -474,7 +488,28 @@ main p:not(.section-label):not(.eyebrow):not(.analysis-note):not(.hero-credentia
 </form>
 </section>
 </main>
-<footer><div><img src="/assets/logo.webp" alt="Duarte Engenharia" width="74" height="74" style="display:block;object-fit:contain;margin-bottom:12px"><strong>DUARTE ENGENHARIA</strong><p style="margin-top:8px">Kézia Duarte · Engenheira Civil | Perita Judicial<br>CREA-SC 191277-4 · CREA-RS 253921<br>Atuação em SC, RS e PR · Atendimento online em Itapema e região · (47) 99123-3830</p></div><div><a href="/inss-de-obra/">INSS de obra</a><a href="/regularizacao-de-imoveis-balneario-camboriu/">Regularização de imóveis</a><a href="/habite-se-averbacao-balneario-camboriu/">Habite-se e averbação</a><a href="/privacidade/">Privacidade</a><a href="mailto:contato@engenhariaduarte.com.br">contato@engenhariaduarte.com.br</a></div></footer>
+<footer class="site-footer">
+<div class="footer-brand">
+<img src="/assets/logo.webp" alt="Duarte Engenharia" width="74" height="74" style="display:block;object-fit:contain;margin-bottom:12px">
+<strong>DUARTE ENGENHARIA</strong>
+<p class="footer-credentials">Kézia Duarte · Engenheira Civil | Perita Judicial<br>CREA-SC 191277-4 · CREA-RS 253921<br>Atuação em SC, RS e PR<br>Atendimento online em Itapema e região<br>(47) 99123-3830</p>
+<div class="footer-services">
+<a href="/inss-de-obra/">INSS de obra</a>
+<a href="/regularizacao-de-imoveis-balneario-camboriu/">Regularização de imóveis</a>
+<a href="/habite-se-averbacao-balneario-camboriu/">Habite-se e averbação</a>
+<span>Avaliação de imóvel</span>
+<span>Vistoria de entrega de chaves</span>
+<span>Vistoria de entrega e saída (aluguel)</span>
+<span>Danos construtivos</span>
+<span>Perícia judicial</span>
+<span>Inspeção predial</span>
+</div>
+</div>
+<div class="footer-contact">
+<a href="mailto:contato@engenhariaduarte.com.br">contato@engenhariaduarte.com.br</a>
+<a href="/privacidade/">Privacidade</a>
+</div>
+</footer>
 <a class="whatsapp-float" href="https://wa.me/5547991233830?text=Ol%C3%A1%2C%20vim%20pela%20p%C3%A1gina%20de%20Itapema%20e%20quero%20entender%20a%20pend%C3%AAncia%20do%20meu%20im%C3%B3vel." target="_blank" rel="noopener" aria-label="Falar com a Duarte Engenharia pelo WhatsApp">WhatsApp · Fale conosco</a>
 <script>
 (function(){var f=document.getElementById('leadForm');if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();if(!f.reportValidity())return;var d=new FormData(f);var msg=['Olá, vim pela página de Itapema e quero entender a pendência do meu imóvel.','Nome: '+d.get('name'),'Meu WhatsApp: '+d.get('phone'),'Situação: '+d.get('situation')].join(String.fromCharCode(10));var url='https://wa.me/5547991233830?text='+encodeURIComponent(msg);var w=window.open(url,'_blank');var st=f.querySelector('[data-status]');st.textContent=w?'Mensagem preparada. Conclua o envio na conversa do WhatsApp aberta.':'O navegador bloqueou a janela. Use o botão flutuante do WhatsApp para continuar.';});})();
