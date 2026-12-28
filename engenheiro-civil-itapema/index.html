@@ -240,6 +240,27 @@ text-align:justify;text-justify:inter-word;hyphens:auto;line-height:1.82
 .proof-strip{padding:18px 20px;gap:8px}
 }
 
+
+/* Ajuste tipográfico: alinhamento justificado consistente em todos os blocos de conteúdo */
+main p:not(.section-label):not(.eyebrow):not(.analysis-note):not(.hero-credentials):not(.privacy){
+  text-align:justify;
+  text-align-last:left;
+  text-justify:inter-word;
+  hyphens:auto;
+  -webkit-hyphens:auto;
+  line-height:1.78;
+}
+@media(max-width:560px){
+  main p:not(.section-label):not(.eyebrow):not(.analysis-note):not(.hero-credentials):not(.privacy){
+    text-align:justify;
+    text-align-last:left;
+    text-justify:inter-word;
+    hyphens:auto;
+    -webkit-hyphens:auto;
+    line-height:1.72;
+  }
+}
+
 </style>
 <script type="application/ld+json">
 {
