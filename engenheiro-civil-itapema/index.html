@@ -276,6 +276,41 @@ main p:not(.section-label):not(.eyebrow):not(.analysis-note):not(.hero-credentia
 .footer-contact{display:flex;flex-direction:column;gap:14px;overflow-wrap:anywhere}
 @media(max-width:760px){.site-footer{gap:26px}.footer-services{grid-template-columns:1fr;gap:9px}.footer-contact{padding-top:4px}}
 
+
+/* Padronização dos rótulos com traço dourado e correção definitiva de alinhamento */
+main h1,main h2,main h3{
+  text-align:left !important;
+  text-align-last:left !important;
+  text-justify:auto !important;
+  hyphens:none !important;
+  -webkit-hyphens:none !important;
+}
+.eyebrow,.section-label{
+  display:flex;
+  align-items:center;
+  justify-content:flex-start;
+  gap:10px;
+  margin:0 0 12px;
+  font-family:Inter,Arial,sans-serif !important;
+  font-size:10px !important;
+  font-weight:700 !important;
+  line-height:1.5 !important;
+  letter-spacing:2px !important;
+  text-align:left !important;
+  text-align-last:left !important;
+  text-justify:auto !important;
+  white-space:normal;
+  hyphens:none !important;
+  -webkit-hyphens:none !important;
+}
+.eyebrow:before,.section-label:before{
+  flex:0 0 34px;
+  width:34px;
+  margin:0;
+}
+.hero-copy>.eyebrow{margin:0 0 14px}
+.section-heading>.section-label{margin:0 0 12px}
+
 </style>
 <script type="application/ld+json">
 {
