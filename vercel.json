@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/engenheiro-civil-itapema",
+      "destination": "/regularizacao-de-imoveis-itapema/",
+      "statusCode": 301
+    },
+    {
+      "source": "/engenheiro-civil-itapema/",
+      "destination": "/regularizacao-de-imoveis-itapema/",
+      "statusCode": 301
+    }
+  ]
+}
