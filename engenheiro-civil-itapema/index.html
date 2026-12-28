@@ -311,6 +311,67 @@ main h1,main h2,main h3{
 .hero-copy>.eyebrow{margin:0 0 14px}
 .section-heading>.section-label{margin:0 0 12px}
 
+
+/* Auditoria de ritmo vertical: reduzir vazios entre blocos no mobile */
+@media(max-width:560px){
+  .hero{
+    min-height:0 !important;
+    padding:44px 20px 38px !important;
+    gap:22px !important;
+    align-items:start;
+  }
+  .hero-copy .lead{margin-bottom:0}
+  .hero-actions{margin:22px 0 20px}
+  .hero-credentials{padding-top:15px}
+  .proof-strip{padding:16px 20px !important;gap:7px !important}
+  main>.section,
+  main>section.section{
+    padding-top:36px !important;
+    padding-bottom:36px !important;
+  }
+  .section-heading{margin-bottom:18px !important}
+  .section-heading h2{margin:10px 0 11px !important}
+  .section-heading p{margin-bottom:12px}
+  .services-grid{gap:12px !important}
+  .service-card{padding:21px 18px !important}
+  .service-card h3{margin:9px 0 10px !important}
+  .service-card ul{margin:13px 0 16px !important}
+  .authority{
+    padding-top:0 !important;
+    padding-bottom:0 !important;
+  }
+  .authority-layout{gap:18px !important}
+  .authority-portrait,.authority-gallery{margin-bottom:14px !important}
+  .authority-copy{margin:0 !important}
+  .authority-list{margin-top:15px !important;gap:9px !important}
+  #metodo{padding-top:34px !important;padding-bottom:34px !important}
+  .method-grid{gap:10px !important}
+  .method{padding:14px 0 5px !important}
+  .method h3{margin:9px 0 !important}
+  .case-proof .section{padding-top:30px !important;padding-bottom:30px !important}
+  .case-intro{margin-bottom:16px !important}
+  .case-study-grid{gap:11px !important}
+  .case-study-card{padding:19px 17px !important}
+  .case-study-card h3{margin-bottom:10px !important}
+  .case-steps{margin:12px 0 15px !important}
+  .local-band .section{
+    padding:32px 20px !important;
+    gap:15px !important;
+  }
+  .local-band h2{margin:9px 0 10px !important}
+  .faq h2{margin:10px 0 17px !important}
+  .faq details{padding:12px 0 !important}
+  .contact{
+    padding:36px 20px !important;
+    gap:18px !important;
+  }
+  .contact h2{margin:10px 0 !important}
+  .contact .notice{margin:15px 0 !important}
+  .contact form{padding-top:15px !important}
+  .site-footer{padding-top:28px !important;padding-bottom:26px !important;gap:20px !important}
+  .footer-services{margin-top:15px !important}
+}
+
 </style>
 <script type="application/ld+json">
 {
