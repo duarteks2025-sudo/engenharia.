@@ -428,6 +428,14 @@ main h1,main h2,main h3{
 }
 </script>
 
+<!-- Google Analytics 4 · Duarte Engenharia -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WX3RZ19389"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-WX3RZ19389');
+</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
@@ -453,7 +461,7 @@ main h1,main h2,main h3{
 <section class="proof-strip" aria-label="Credenciais profissionais">
 <div class="proof"><strong>3 estados</strong><span>Atuação em SC, RS e PR</span></div>
 <div class="proof"><strong>Perita</strong><span>Atuação em engenharia judicial</span></div>
-<div class="proof"><strong>4,9</strong><span>28 avaliações no Google</span></div>
+<div class="proof"><strong>4,9</strong><span>27 avaliações no Google</span></div>
 </section>
 
 <section class="section" id="servicos">
@@ -524,7 +532,7 @@ main h1,main h2,main h3{
 
 <section class="authority" id="reputacao">
 <div class="section authority-layout">
-<div><div class="authority-number">4,9<small>28 AVALIAÇÕES NO GOOGLE</small></div></div>
+<div><div class="authority-number">4,9<small>27 avaliações NO GOOGLE</small></div></div>
 <div>
 <p class="section-label">Reputação e confiança</p>
 <h2>O compromisso técnico também se reflete na experiência dos clientes.</h2>
@@ -584,7 +592,7 @@ main h1,main h2,main h3{
 <p class="case-result"><strong>Aprendizado:</strong> nem toda cobrança corresponde necessariamente ao valor devido. A análise técnica individualizada permite verificar oportunidades de redução legal do INSS, quando aplicável, com base nos documentos e critérios pertinentes.</p>
 </article>
 </div>
-<a class="google-seal" href="https://share.google/8OHrpvAil8EkFcq3s" target="_blank" rel="noopener">4,9 no Google — 28 avaliações · Ler avaliações ↗</a>
+<a class="google-seal" href="https://share.google/8OHrpvAil8EkFcq3s" target="_blank" rel="noopener">4,9 no Google — 27 avaliações · Ler avaliações ↗</a>
 </div>
 </section>
 
@@ -653,5 +661,32 @@ main h1,main h2,main h3{
 (function(){var f=document.getElementById('leadForm');if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();if(!f.reportValidity())return;var d=new FormData(f);var msg=['Olá, vim pela página de Itapema e quero entender a pendência do meu imóvel.','Nome: '+d.get('name'),'Meu WhatsApp: '+d.get('phone'),'Situação: '+d.get('situation')].join(String.fromCharCode(10));var url='https://wa.me/5547991233830?text='+encodeURIComponent(msg);var w=window.open(url,'_blank');var st=f.querySelector('[data-status]');st.textContent=w?'Mensagem preparada. Conclua o envio na conversa do WhatsApp aberta.':'O navegador bloqueou a janela. Use o botão flutuante do WhatsApp para continuar.';});})();
 </script>
 <script>(function(){var b=document.querySelector(".mobile-menu-toggle"),n=document.getElementById("itapema-nav");if(!b||!n)return;b.addEventListener("click",function(){var open=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",String(!open));n.classList.toggle("is-open",!open);});n.addEventListener("click",function(e){if(e.target.closest("a")){b.setAttribute("aria-expanded","false");n.classList.remove("is-open");}});})();</script>
+<!-- Mensuração de conversões da landing page de Itapema -->
+<script>
+(function(){
+  if(typeof window.gtag !== 'function') return;
+  document.addEventListener('click', function(event){
+    var link = event.target.closest('a[href]');
+    if(!link) return;
+    var href = link.getAttribute('href') || '';
+    if(/^https?:\/\/(wa\.me|api\.whatsapp\.com)\//i.test(href)){
+      window.gtag('event', 'whatsapp_click', {
+        page_area: 'itapema',
+        link_text: (link.innerText || link.getAttribute('aria-label') || '').trim().slice(0,80)
+      });
+    }
+  });
+  var form = document.getElementById('leadForm');
+  if(form){
+    form.addEventListener('submit', function(){
+      if(!form.reportValidity()) return;
+      window.gtag('event', 'generate_lead', {
+        method: 'whatsapp_form',
+        page_area: 'itapema'
+      });
+    });
+  }
+})();
+</script>
 </body>
 </html>
