@@ -91,8 +91,8 @@ h1 em{font-style:normal;color:var(--gold-light)}
 .proof{padding:4px clamp(10px,2vw,24px);border-right:1px solid var(--line);min-width:0}.proof:first-child{padding-left:0}.proof:last-child{border:0}
 .proof strong{display:block;font:500 27px 'Playfair Display',serif;color:var(--gold-light);margin-bottom:4px}
 .proof span{font:600 9px/1.6 Inter,sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:#b9b5aa}
-.section{padding:94px clamp(22px,7vw,110px);max-width:1600px;margin:auto}
-.section-heading{max-width:900px;margin-bottom:46px}
+.section{padding:68px clamp(22px,7vw,110px);max-width:1600px;margin:auto}
+.section-heading{max-width:900px;margin-bottom:32px}
 .section-heading h2{font-size:clamp(34px,4vw,53px);margin:19px 0 18px}
 .section-heading p{color:#c8c5bc;max-width:850px;font-size:15px}
 .services-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
@@ -157,7 +157,21 @@ footer strong{color:#eee5d0;letter-spacing:2px}footer>div:last-child{display:fle
 
 .analysis-note{font-size:12px;line-height:1.7;color:#d2c9ae;max-width:700px;margin:-12px 0 26px}
 .whatsapp-float{position:fixed;right:22px;bottom:22px;z-index:20;display:flex;align-items:center;gap:9px;padding:13px 17px;border-radius:999px;background:#1f9d57;color:#fff;font:700 11px Inter,sans-serif;box-shadow:0 8px 28px #0008}
-.case-proof{background:#111;border-block:1px solid var(--line)}.case-proof .section{padding-top:58px;padding-bottom:58px}.case-proof h2{font-size:clamp(32px,4vw,48px);margin:15px 0}.case-proof p{color:#d0ccc2;max-width:900px;text-align:justify}.google-seal{display:inline-flex;margin-top:14px;padding:10px 15px;border:1px solid var(--gold);color:var(--gold-light);font-size:11px;font-weight:700;letter-spacing:.6px}
+.case-proof{background:#111;border-block:1px solid var(--line)}
+.case-intro{color:#d0ccc2;max-width:920px;margin-bottom:28px}
+.case-study-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px;align-items:stretch}
+.case-study-card{padding:28px;background:linear-gradient(145deg,#191916,#10100f);border:1px solid rgba(201,168,76,.28);min-width:0}
+.case-kicker{display:block;color:var(--gold);font:700 9px/1.6 Inter,sans-serif;letter-spacing:1.7px;margin-bottom:14px}
+.case-study-card h3{font-size:clamp(24px,2.6vw,32px);margin:0 0 15px;color:var(--paper)}
+.case-study-card p{font-size:13px;line-height:1.8;color:#c9c5bb;text-align:left}
+.case-steps{padding-left:20px;margin:18px 0 22px;display:grid;gap:9px;color:#d6d1c5;font-size:12px;line-height:1.7}
+.case-steps li::marker{color:var(--gold)}
+.case-steps strong,.case-result strong{color:var(--gold-light)}
+.case-study-card .case-result{border-top:1px solid var(--line);padding-top:15px;margin-top:16px}
+.case-study-secondary{display:flex;flex-direction:column}
+.case-study-secondary .case-result{margin-top:auto}
+@media(max-width:900px){.case-study-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:650px){.case-study-grid{grid-template-columns:1fr}.case-study-card{padding:23px 20px}}.case-proof .section{padding-top:48px;padding-bottom:48px}.case-proof h2{font-size:clamp(32px,4vw,48px);margin:15px 0}.case-proof p{color:#d0ccc2;max-width:900px;text-align:justify}.google-seal{display:inline-flex;margin-top:14px;padding:10px 15px;border:1px solid var(--gold);color:var(--gold-light);font-size:11px;font-weight:700;letter-spacing:.6px}
 @media(max-width:900px){header{padding:12px 18px;gap:12px}nav{gap:13px;font-size:9px;letter-spacing:.5px}.header-cta{padding:0 12px}}
 @media(max-width:760px){header{position:relative;flex-wrap:nowrap;gap:10px}.mobile-menu-toggle{display:inline-flex;align-items:center;gap:8px;margin-left:auto;background:transparent;border:1px solid var(--gold);color:var(--gold-light);padding:10px 12px;font:700 10px Inter,sans-serif;text-transform:uppercase;letter-spacing:1px}header nav{display:none;position:absolute;left:0;right:0;top:100%;width:100%;padding:16px 22px;background:#10100f;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:15px;z-index:10}header nav.is-open{display:flex}.header-cta{white-space:nowrap}}\n@media(max-width:560px){header{flex-wrap:nowrap;gap:8px}.brand-logo{width:56px;height:56px;flex-basis:56px}.brand-name{display:none}.mobile-menu-toggle{padding:9px 10px;font-size:9px}.header-cta{font-size:8px;padding:0 9px;min-height:36px}.proof-strip{grid-template-columns:1fr;gap:10px;padding:20px 22px}.proof,.proof:first-child{padding:8px 0;border-right:0;border-bottom:1px solid var(--line)}.proof:last-child{border-bottom:0}.proof strong{font-size:23px}.proof span{font-size:9px}.analysis-note{margin:0 0 22px}.whatsapp-float{right:14px;bottom:14px;padding:12px 14px}.case-proof .section{padding-top:48px;padding-bottom:48px}}
 </style>
@@ -302,7 +316,37 @@ footer strong{color:#eee5d0;letter-spacing:2px}footer>div:last-child{display:fle
 </div>
 </section>
 
-<section class="case-proof" id="caso-real"><div class="section"><p class="section-label">Experiência prática</p><h2>Caso real, sem exposição do cliente</h2><p>Num caso real no litoral de Santa Catarina, a cobrança de INSS de obra caiu 50,2% depois da conferência do cadastro, da área e das datas da construção. Nem toda cobrança é devida no valor apresentado. Antes de pagar, confira o cálculo.</p><a class="google-seal" href="https://share.google/8OHrpvAil8EkFcq3s" target="_blank" rel="noopener">4,9 no Google — 28 avaliações · Ler avaliações ↗</a></div></section>
+<section class="case-proof" id="caso-real">
+<div class="section">
+<p class="section-label">Experiência prática · Resultados conduzidos de ponta a ponta</p>
+<h2>Regularização imobiliária na prática: do projeto à estruturação do condomínio.</h2>
+<p class="case-intro">Cada imóvel tem exigências próprias. Estes dois exemplos demonstram frentes distintas de atuação da Duarte Engenharia, sempre com escopo técnico definido e respeito às competências de cada órgão público e entidade envolvida.</p>
+<div class="case-study-grid">
+<article class="case-study-card">
+<span class="case-kicker">ESTUDO DE CASO 01 · REGULARIZAÇÃO INTEGRAL</span>
+<h3>Uma jornada completa de regularização, da concepção à instituição do condomínio.</h3>
+<p>Em um trabalho conduzido com êxito do início ao fim, a atuação integrou as etapas técnicas e administrativas necessárias para estruturar a regularidade do empreendimento e sua organização condominial.</p>
+<ol class="case-steps">
+<li><strong>Projeto:</strong> elaboração dos projetos e documentos técnicos pertinentes.</li>
+<li><strong>Prefeitura:</strong> encaminhamento e aprovação municipal do projeto.</li>
+<li><strong>Corpo de Bombeiros:</strong> condução dos procedimentos e aprovações aplicáveis.</li>
+<li><strong>Receita Federal:</strong> regularização das obrigações fiscais da construção.</li>
+<li><strong>Área ambiental:</strong> atendimento das exigências e trâmites ambientais pertinentes.</li>
+<li><strong>Registro de Imóveis:</strong> averbação da construção e formalização registral.</li>
+<li><strong>Condomínio:</strong> instituição do condomínio, com elaboração da convenção e do regimento interno.</li>
+</ol>
+<p class="case-result"><strong>Resultado:</strong> etapas concluídas com êxito, abrangendo desde a elaboração do projeto até a averbação e a instituição do condomínio, com convenção e regimento interno.</p>
+</article>
+<article class="case-study-card case-study-secondary">
+<span class="case-kicker">ESTUDO DE CASO 02 · INSS DE OBRA</span>
+<h3>Revisão técnica que identificou uma redução de 50,2%.</h3>
+<p>Em um caso real no litoral de Santa Catarina, a conferência do cadastro, da área e das datas da construção resultou em redução de 50,2% no valor inicialmente apurado para o INSS de obra.</p>
+<p class="case-result"><strong>Aprendizado:</strong> nem toda cobrança corresponde necessariamente ao valor devido. A análise técnica individualizada permite verificar oportunidades de redução legal do INSS, quando aplicável, com base nos documentos e critérios pertinentes.</p>
+</article>
+</div>
+<a class="google-seal" href="https://share.google/8OHrpvAil8EkFcq3s" target="_blank" rel="noopener">4,9 no Google — 28 avaliações · Ler avaliações ↗</a>
+</div>
+</section>
 
 <section class="local-band">
 <div class="section">
